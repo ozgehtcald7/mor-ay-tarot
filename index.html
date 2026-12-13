@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mor Ay Tarot Günlüğü</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="ay" aria-hidden="true">🌙</div>
+    <h1>Mor Ay Tarot Günlüğü</h1>
+    <p>Sorunu aklından geçir, kartlarını çek, hissettiklerini günlüğe yaz.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Açılımını seç</h2>
+      <div id="acilimlar" class="acilimlar"></div>
+      <p id="aciklama" class="soluk"></p>
+      <div id="masa" class="masa"></div>
+      <div class="dugmeler">
+        <button id="cek" type="button" class="ana">Kart çek</button>
+        <button id="sifirla" type="button">Yeniden karıştır</button>
+      </div>
+      <p id="cevap" class="cevap" role="status" hidden></p>
+      <ul id="anlamlar" class="anlamlar"></ul>
+    </section>
+
+    <section>
+      <h2>Günlüğe ekle</h2>
+      <form id="form">
+        <label for="rumuz">Rumuz (gerçek adını yazma)</label>
+        <input id="rumuz" minlength="2" maxlength="30" required autocomplete="off">
+        <label for="mesaj">Bu açılım sana ne düşündürdü?</label>
+        <textarea id="mesaj" rows="3" maxlength="280" required></textarea>
+        <button id="kaydet" class="ana" disabled>Kaydet</button>
+        <p id="durum" class="soluk" role="status"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Ortak günlük</h2>
+      <p class="soluk">Buraya yazılanları herkes görebilir.</p>
+      <p id="listeDurum" class="soluk">Yükleniyor…</p>
+      <ul id="liste" class="liste"></ul>
+    </section>
+  </main>
+
+  <footer>Eğlence ve kendini düşünme amaçlıdır; kehanet veya tavsiye değildir.</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
