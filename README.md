@@ -20,6 +20,6 @@ Bu projede Claude (Anthropic) kullanıldı. Tarot fikrini, mor temayı ve açıl
 CONTEXT.md, kod, kart anlamları, SQL ve README taslağını Claude yazdı.
 Kendi yaptıklarım: Supabase projesini açıp SQL'i çalıştırdım, dosyaları GitHub'a yükleyip GitHub Pages ile yayınladım, siteyi deneyip ekran görüntülerini aldım. Bu adımlarda Claude'un yönlendirmesini kullandım.
 
-Öğrenci: [EKSİK]
+Öğrenci: Özge Hatice Aldatmaz
 
 Eğlence amaçlıdır; kehanet veya tavsiye değildir.
